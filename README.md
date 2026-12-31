@@ -8,7 +8,7 @@ A 20-second 3D reel made with React and Three.js (React Three Fiber), custom ani
 - 200,000 blades of grass grow in tufts.
 - At the end the fireflies fly in the air, with little glowing hearts.
 
-## Reel
+## Preview (in low Low Quality)
 
 https://github.com/user-attachments/assets/d338d7bb-67fa-4fdf-aea2-c90de41e091e
 
@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/d338d7bb-67fa-4fdf-aea2-c90de41e091e
 You need **Node.js 18+** (https://nodejs.org).
 
 ```bash
-cd "Flower Garden"
+cd Flower-Garden
 npm install
 npm run dev
 ```
