@@ -1,5 +1,5 @@
 # Garden:
-          "You love flowers… so I coded a garden that never wilts"
+"You love flowers… so I coded a garden that never wilts"
 
 A 20-second 3D reel made with React and Three.js (React Three Fiber), custom animation, and flower atlases.
 
